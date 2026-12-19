@@ -1,0 +1,1 @@
+Developed an emotion detection system using text embeddings and OpenAI APIs to classify emotions from user-provided text. Implemented natural language processing techniques and real-time API integration to analyze emotional patterns through an intuitive interface, supporting applications such as customer feedback analysis and sentiment monitoring.
